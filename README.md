@@ -1,83 +1,102 @@
-Hi, I'm Senali Vihanga 👋
+# Hi, I'm Senali Vihanga 👋
 
-🎓 ICT Undergraduate at General Sir John Kotelawala Defence University (KDU)
+🎓 **Information and Communication Technology Undergraduate** at General Sir John Kotelawala Defence University (KDU).
 
-🌐 Interested in Networking, System Administration, Cybersecurity, IoT, Mobile Application Development , Software Engineering and Web development.
+💻 An aspiring IT professional interested in Software Engineering, Web Development, Mobile Application Development, Networking, System Administration, and IoT.
 
-💡 Passionate about learning new technologies and building practical projects that solve real-world problems.
+🌱 Passionate about learning new technologies, developing practical solutions, and continuously improving my technical and problem-solving skills.
 
-🚀 About Me
+## 🚀 About Me
 
-🎓 ICT Undergraduate at KDU
-🌱 Currently learning Flutter, Networking, and Cybersecurity
-🔍 Interested in System Administration and IT Infrastructure
-💻 Enthusiastic about Mobile App Development and IoT Solutions
-📚 Continuously improving technical and problem-solving skills
+- 🎓 ICT Undergraduate at General Sir John Kotelawala Defence University.
+- 💼 Software Engineering Intern at the ICT Department of Sri Lanka Railways.
+- 🌱 Currently exploring Flutter, Web Development, Networking, and System Administration.
+- 💡 Interested in developing software applications and exploring modern IT technologies.
+- 🔍 Enjoy working on practical projects and learning through hands-on experience.
+- 📚 Always eager to learn, collaborate, and grow as an IT professional.
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-Programming & Development
-- Flutter
+**Programming & Software Development**
 - Dart
+- Java
+- PHP
+- JavaScript
+- Laravel
+- Flutter
+
+**Web Development**
 - HTML
 - CSS
-- JavaScript
-- Java
-- Laravel
+- Bootstrap
+- Tailwind CSS
 
-Networking & Cybersecurity
+**Networking & System Administration**
 - Cisco Packet Tracer
 - Network Fundamentals
-- System Administration
-- Cybersecurity Fundamentals
+- IP Addressing & Subnetting
+- Router & Switch Configuration
+- System Administration Fundamentals
 
-Tools & Technologies
+**IoT**
+- IoT Concepts
+- Cisco Packet Tracer IoT Simulations
+
+**Databases & Tools**
+- MySQL
 - Git & GitHub
+- XAMPP
+- Visual Studio Code
 - Microsoft Office Suite
 - Google Workspace
-- IoT Concepts
 
-📂 Featured Projects
+## 📂 Featured Projects
 
-🏠 Smart Home Automation System
-Individual IoT project developed using Cisco Packet Tracer to simulate a smart home environment with automated devices and sensor-based monitoring.
+🏠 **Smart Home Automation System**
 
-📱 Grama Niladhari Online Service (GNOS)
-Flutter-based mobile application developed as a university group project to provide digital access to Grama Niladhari services.
+An individual IoT project developed using Cisco Packet Tracer to simulate a smart home environment with automated devices and sensor-based monitoring.
 
-🎉 KDU Events LK
-University event management platform developed as a group project to improve event organization and accessibility.
+📱 **Grama Niladhari Online Service (GNOS)**
 
-🏆 Certifications
+A Flutter-based mobile application developed as a university group project to provide digital access to Grama Niladhari services.
+
+🎉 **KDU Events LK**
+
+A university event management platform developed as a group project to improve event organization and accessibility.
+
+🚆 **Sri Lanka Railway – Colombo Quarters Management System**
+
+A web-based management system developed during my Software Engineering internship to support railway quarters applications, administration, and management processes.
+
+## 🏆 Certifications
 
 - Cisco Networking Academy Certifications
+- Cisco Networking and IT-related Certifications
 - Credly Digital Badges
-- Networking and Cybersecurity Related Certifications
 
-🌐 Connect With Me
+## 🌐 Connect With Me
 
-💼 LinkedIn: https://www.linkedin.com/in/senali-vihanga
+- 💼 LinkedIn: [Senali Vihanga](https://www.linkedin.com/in/senali-vihanga)
+- 🏅 Credly: [My Credly Profile](https://www.credly.com/users/senali-vihanga)
+- 💻 GitHub: [@senalivihanga](https://github.com/senalivihanga)
 
-🏅 Credly: https://www.credly.com/users/senali-vihanga
-
-💻 GitHub: https://github.com/senalivihanga
-
-📈 Career Interests
+## 📈 Career Interests
 
 - Software Engineering
-- Web Developing
+- Web Development
+- Mobile Application Development
 - Networking
 - System Administration
-- Cybersecurity
-- Mobile Application Development
-- IoT Solutions
+- Internet of Things (IoT)
 
-🎯 Current Goals
+## 🎯 Current Goals
 
-- Improve Flutter development skills
-- Build networking and cybersecurity projects
-- Develop practical IoT solutions
-- Expand GitHub project portfolio
-- Gain industry experience through internships
+- 🚀 Enhance software and application development skills.
+- 💻 Build practical web and mobile applications.
+- 🌐 Strengthen networking and system administration knowledge.
+- 📂 Expand my GitHub portfolio with meaningful projects.
+- 🤝 Gain industry experience and collaborate on innovative projects.
 
-⭐ Thank you for visiting my profile!
+---
+
+⭐ **Thank you for visiting my profile! Feel free to explore my repositories and connect with me.**
