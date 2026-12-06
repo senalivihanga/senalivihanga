@@ -8,12 +8,12 @@
 
 ## 🚀 About Me
 
-- 🎓 ICT Undergraduate at General Sir John Kotelawala Defence University.
-- 💼 Software Engineering Intern at the ICT Department of Sri Lanka Railways.
-- 🌱 Currently exploring Flutter, Web Development, Networking, and System Administration.
-- 💡 Interested in developing software applications and exploring modern IT technologies.
-- 🔍 Enjoy working on practical projects and learning through hands-on experience.
-- 📚 Always eager to learn, collaborate, and grow as an IT professional.
+ 🎓 ICT Undergraduate at General Sir John Kotelawala Defence University.
+ 💼 Software Engineering Intern at the ICT Department of Sri Lanka Railways.
+ 🌱 Currently exploring Flutter, Web Development, Networking, and System Administration.
+ 💡 Interested in developing software applications and exploring modern IT technologies.
+ 🔍 Enjoy working on practical projects and learning through hands-on experience.
+ 📚 Always eager to learn, collaborate, and grow as an IT professional.
 
 ## 🛠️ Technical Skills
 
